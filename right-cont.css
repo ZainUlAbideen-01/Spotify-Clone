@@ -1,0 +1,413 @@
+.right-cont {
+    width: calc(100vw - 27vw);
+    background: linear-gradient(to bottom, #222222, 20%, #121212);
+    margin: 5px;
+    border-radius: 8px;
+    height: calc(100vh - 70px);
+    overflow-y: auto;
+    position: relative;
+}
+
+.header {
+    color: white;
+    padding: 30px 30px 5px 30px;
+    font-weight: 700;
+    font-size: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.youralbumstext:hover {
+    text-decoration: underline;
+}
+
+.youralbumstext {
+    cursor: pointer;
+}
+
+.showall {
+    font-size: 13px;
+    color: #b2b2b2;
+    cursor: pointer;
+}
+
+.showall:hover {
+    text-decoration: underline;
+}
+
+.albums {
+    display: flex;
+    margin: 0 25px 0 25px;
+    overflow-x: auto;
+    position: relative;
+}
+
+.album-box {
+    width: 150px;
+    color: white;
+    padding: 13px;
+    transition: all 100ms ease-in-out 0s;
+    max-height: max-content;
+    border-radius: 5px;
+    cursor: pointer;
+    position: relative;
+}
+
+.album-box:hover {
+    background-color: #242424;
+}
+
+.title {
+    font-size: 15px;
+    overflow-y: hidden;
+    text-overflow: ellipsis;
+}
+
+.author {
+    color: #b2b2b2;
+    font-size: 13px;
+}
+
+.album-box img {
+    width: 150px;
+    border-radius: 7px;
+}
+
+.artist-box #artistpic {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    object-position: center center;
+    border-radius: 50%;
+}
+
+.artists {
+    display: flex;
+}
+
+.artist-box {
+    padding: 9px;
+}
+
+.green-play-btn img {
+    width: 20px;
+    padding-left: 3px;
+}
+
+.green-play-btn {
+    height: 50px;
+    width: 50px;
+    border-radius: 60%;
+    background-color: #1ee366;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    right: 21px;
+    top: 120px;
+    opacity: 0;
+    transition: all 200ms ease-in-out 0s;
+}
+
+.album-box:hover .green-play-btn {
+    opacity: 1;
+    top: 105px;
+}
+
+.movebtn {
+    background-color: rgb(50, 49, 49);
+    border: 0;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    position: absolute;
+    top: 82px;
+    z-index: 1;
+    opacity: 0;
+}
+
+.movebtnleft {
+    padding-right: 12px;
+}
+
+.movebtnright {
+    padding-left: 12px;
+    right: 0;
+}
+
+.movebtn img {
+    width: 15px;
+}
+
+#ab,
+#artb {
+    scroll-behavior: smooth;
+}
+
+#ab::-webkit-scrollbar-thumb,
+#artb::-webkit-scrollbar-thumb {
+    visibility: hidden;
+}
+
+/* ------------------------------------------- */
+#song-view {
+    display: none;
+}
+
+#gradiant-img {
+    width: 220px;
+    border-radius: 10px;
+    box-shadow: 4px 4px 22px -2px #121212;
+}
+
+#song-data {
+    color: white;
+    font-size: 60px;
+}
+
+#song-cont {
+
+    display: flex;
+    margin: 30px;
+    gap: 30px;
+    align-items: center;
+}
+
+.small-data {
+    font-size: 15px;
+    color: #efefef;
+    padding-top: 15px;
+}
+
+#exitbutton {
+    cursor: pointer;
+    top: 10px;
+    right: 10px;
+    position: absolute;
+    font-size: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 61px;
+    gap: 10px;
+    background-color: #3e3e3e;
+    opacity: 0.5;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 15px;
+    padding-right: 15px;
+    border-radius: 20px;
+    transition: all 100ms ease-in-out 0s;
+}
+
+#exitbutton:hover {
+    scale: 1.05;
+}
+
+#exitbutton img {
+    width: 20px;
+}
+
+#songinterface {
+    background-color: rgba(0, 0, 0, 0.25);
+    height: calc(100vh - 381px);
+    padding-top: 26px;
+}
+
+.greenbtnsong img {
+    width: 20px;
+    padding-left: 3px;
+}
+
+.greenbtnsong {
+    height: 50px;
+    width: 50px;
+    border-radius: 60%;
+    background-color: #1ee366;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 100ms ease-in-out 0s;
+    cursor: pointer;
+}
+
+.greenbtnsong:hover {
+    background-color: #66ec97;
+    scale: 1.06;
+}
+
+.head {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-left: 26px;
+}
+
+#roundnplus {
+    width: 30px;
+    cursor: pointer;
+    transition: all 100ms ease-in-out 0s;
+}
+
+#roundnplus:hover {
+    fill: #efeded;
+    scale: 1.06;
+}
+
+#dots {
+    width: 30px;
+    cursor: pointer;
+    transition: all 100ms ease-in-out 0s;
+}
+
+#dots:hover {
+    fill: #efeded;
+    scale: 1.06;
+}
+
+#titleandtime {
+    color: white;
+    display: flex;
+    font-size: 14px;
+    justify-content: space-between;
+    padding: 0 100px 0 100px;
+    margin-top: 30px;
+}
+
+#clock {
+    width: 18px;
+}
+
+#horizontalline {
+    background-color: #b3b3b3;
+    height: 1px;
+    opacity: 0.2;
+    margin: 15px 40px 15px 40px;
+}
+
+#playingbox {
+    background-color: rgba(255, 255, 255, 0.3);
+    display: flex;
+    color: white;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px;
+    margin: 33px 80px 0 80px;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+#pbname:hover {
+    text-decoration: underline;
+}
+
+.pbicon {
+    width: 12px;
+    padding: 0 20px 0 12px;
+}
+
+#pbleft {
+    display: flex;
+    align-items: center;
+}
+
+#pbright {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+svg {
+    display: block;
+}
+
+#songbuttonsandbar {
+    background-color: #272626;
+    margin: 15px 35px 10px 35px;
+    border-radius: 6px;
+    padding-bottom: 10px;
+}
+
+
+#nameandtime {
+    display: flex;
+    position: relative;
+    color: white;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 16px 5px 16px;
+}
+
+#playbtn {
+    margin: 5px;
+    margin-left: 7px;
+}
+#pausebtn{
+    margin: 7px;
+}
+.outercircle{
+    background-color: #414141;
+    border: 2px solid #1ee366;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.move {
+    width: 40px;
+    cursor: pointer;
+    display: block;
+}
+
+.back {
+    transform: scaleX(-1);
+    transform-origin: center;
+}
+
+#sbuttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+#seekbar{
+    background-color: rgb(181, 179, 179);
+    height: 3px;
+    margin: 9px 30px 0px 30px;
+    display: flex;
+    cursor: pointer;
+    align-items: center;
+    transition: all 300ms ease-in 0s;
+}
+#seekbar:hover{
+    height: 4px;
+}
+#circle{
+    background-color: white;
+    width: 11px;
+    height: 11px;
+    border-radius: 50px;
+    cursor: pointer;
+    position: relative;
+    transition: all 300ms ease-out 0s;
+    left: 0%;
+}
+#speaker{
+    width: 20px;
+}
+#volume{
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin-top: 5px;
+}
+#timenvol{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+#range{
+    width: 70px;
+}
