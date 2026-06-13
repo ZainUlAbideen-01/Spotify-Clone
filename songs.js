@@ -18,7 +18,7 @@ let pausestring = `<div class = "outercircle">                                  
                                                 fill="#1ee366" />
                                         </svg>`
 async function getalbums() {
-    let album_names = await fetch("http://127.0.0.1:3000/albums");
+    let album_names = await fetch("/albums");
     let text = await album_names.text();
     let div = document.createElement("div");
     div.innerHTML = text;
@@ -34,11 +34,11 @@ async function getalbums() {
 async function loadalbums(array) {
     for (let i = 1; i < array.length; i++) {
         const element = array[i];
-        let response = await fetch(`http://127.0.0.1:3000/albums/${element}info.json`)
+        let response = await fetch(`/albums/${element}info.json`)
         let data = await response.json();
         let title = data.title;
         let description = data.description;
-        let imagesource = `http://127.0.0.1:3000/albums/${element}cover.jpg`;
+        let imagesource = `/albums/${element}cover.jpg`;
 
         let box = document.createElement("div");
         box.setAttribute("class", "album-box");
@@ -66,7 +66,7 @@ let playingboxstime = document.getElementById('stime');
 let music = new Audio('');
 function fillwhitebox(songname, albumname) {
     whitebox_name.innerText = songname;
-    music.src = `http://127.0.0.1:3000/albums/${albumname}${songname}.mp3`;
+    music.src = `/albums/${albumname}${songname}.mp3`;
     music.addEventListener('loadedmetadata', function () {
         document.getElementsByClassName('duration')[0].innerText = formatTime(music.duration);
         playingboxstime.innerText = `0:00 / ${formatTime(music.duration)}`
@@ -83,7 +83,7 @@ async function loadsongs(albumname) {
     let first = true;
     let lib = document.getElementById("lib");
     lib.innerHTML = "";
-    let names = await fetch(`http://127.0.0.1:3000/albums/${albumname}`);
+    let names = await fetch(`/albums/${albumname}`);
     let div = document.createElement("div");
     let text = await names.text();
     div.innerHTML = text;
@@ -124,12 +124,12 @@ let songview = document.getElementById('song-view');
 let defaultview = document.getElementById('default-view');
 
 async function getsongdata(element) {
-    let response = await fetch(`http://127.0.0.1:3000/albums/${element}info.json`)
+    let response = await fetch(`/albums/${element}info.json`)
     let data = await response.json();
     let title = data.title;
     let description = data.description;
     let count = 0;
-    let names = await fetch(`http://127.0.0.1:3000/albums/${element}`);
+    let names = await fetch(`/albums/${element}`);
     let div = document.createElement("div");
     let text = await names.text();
     div.innerHTML = text;
