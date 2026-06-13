@@ -1,0 +1,26 @@
+{
+  "albums": [
+    "Angry_(mood)",
+    "Bright_(mood)",
+    "Chill_(mood)",
+    "Dark_(mood)",
+    "Diljit",
+    "Funky_(mood)",
+    "Love_(mood)",
+    "cs",
+    "karan_aujla",
+    "ncs"
+  ],
+  "songs": {
+    "Angry_(mood)": ["Bad Guy.mp3", "Blinding Lights.mp3", "Bohemian Rhapsody.mp3", "Hey Ya!.mp3", "Hotel California.mp3", "Levitating.mp3", "Rolling in the Deep.mp3", "Shape of You.mp3", "Smells Like Teen Spirit.mp3", "Uptown Funk.mp3"],
+    "Bright_(mood)": ["Can't Stop the Feeling!.mp3", "Clocks.mp3", "Hallelujah.mp3", "Hey Ya!.mp3", "Lose Yourself.mp3", "Old Town Road.mp3", "Rolling in the Deep.mp3", "Shallow.mp3", "Shape of You.mp3", "Someone .mp3"],
+    "Chill_(mood)": ["Bad Guy.mp3", "Blinding Lights.mp3", "Bohemian Rhapsody.mp3", "Hey Ya!.mp3", "Hotel California.mp3", "Levitating.mp3", "Rolling in the Deep.mp3", "Shape of You.mp3", "Smells Like Teen Spirit.mp3", "Uptown Funk.mp3"],
+    "Dark_(mood)": ["Bad Guy.mp3", "Blinding Lights.mp3", "Bohemian Rhapsody.mp3", "Hey Ya!.mp3", "Hotel California.mp3", "Levitating.mp3", "Rolling in the Deep.mp3", "Shape of You.mp3", "Smells Like Teen Spirit.mp3", "Uptown Funk.mp3"],
+    "Diljit": ["Can't Stop the Feeling!.mp3", "Clocks.mp3", "Hallelujah.mp3", "Hey Ya!.mp3", "Lose Yourself.mp3", "Old Town Road.mp3", "Rolling in the Deep.mp3", "Shallow.mp3", "Shape of You.mp3", "Someone .mp3"],
+    "Funky_(mood)": ["Bad Guy.mp3", "Blinding Lights.mp3", "Bohemian Rhapsody.mp3", "Hey Ya!.mp3", "Hotel California.mp3", "Levitating.mp3", "Rolling in the Deep.mp3", "Shape of You.mp3", "Smells Like Teen Spirit.mp3", "Uptown Funk.mp3"],
+    "Love_(mood)": ["Bad Guy.mp3", "Blinding Lights.mp3", "Bohemian Rhapsody.mp3", "Hey Ya!.mp3", "Hotel California.mp3", "Levitating.mp3", "Rolling in the Deep.mp3", "Shape of You.mp3", "Smells Like Teen Spirit.mp3", "Uptown Funk.mp3"],
+    "cs": ["Can't Stop the Feeling!.mp3", "Clocks.mp3", "Hallelujah.mp3", "Hey Ya!.mp3", "Lose Yourself.mp3", "Old Town Road.mp3", "Rolling in the Deep.mp3", "Shallow.mp3", "Shape of You.mp3", "Someone .mp3"],
+    "karan_aujla": ["Can't Stop the Feeling!.mp3", "Clocks.mp3", "Hallelujah.mp3", "Hey Ya!.mp3", "Lose Yourself.mp3", "Old Town Road.mp3", "Rolling in the Deep.mp3", "Shallow.mp3", "Shape of You.mp3", "Someone .mp3"],
+    "ncs": ["Can't Stop the Feeling!.mp3", "Clocks.mp3", "Hallelujah.mp3", "Hey Ya!.mp3", "Lose Yourself.mp3", "Old Town Road.mp3", "Rolling in the Deep.mp3", "Shallow.mp3", "Shape of You.mp3", "Someone .mp3"]
+  }
+}
